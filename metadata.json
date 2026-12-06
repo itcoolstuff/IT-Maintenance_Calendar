@@ -1,0 +1,6 @@
+{
+  "name": "Maintenance Calendar",
+  "description": "Offline-first IT maintenance scheduler with recurring task cadence, completion logs, browser reminders, and JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
